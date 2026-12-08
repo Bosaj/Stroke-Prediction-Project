@@ -8,6 +8,8 @@
 [![Streamlit App](https://img.shields.io/badge/Streamlit-Clinical%20Risk%20Calculator-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://share.streamlit.io)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 
+**Live showcase:** <https://bosaj.github.io/Stroke-Prediction-Project/> (README and notebooks rendered on GitHub Pages)
+
 An end-to-end Machine Learning healthcare platform engineered to predict stroke risk probability based on clinical biomarkers, demographic attributes, and lifestyle parameters using an optimized **XGBoost Classifier**.
 
 ---
